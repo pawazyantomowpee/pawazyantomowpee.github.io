@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星火体育直播_高清体育赛事在线观看_足球篮球直播平台</title>
+<meta name="description" content="星火体育直播提供足球、篮球、网球等高清体育赛事在线观看，实时比分、赛程预告与赛事解说，多终端流畅播放，随时随地看精彩比赛。">
+<meta name="keywords" content="星火体育直播,体育赛事直播,足球直播,篮球直播,在线看球">
+<link rel="canonical" href="https://www.xinghuosports.example/">
+<meta property="og:title" content="星火体育直播_高清体育赛事在线观看_足球篮球直播平台">
+<meta property="og:description" content="星火体育直播提供足球、篮球、网球等高清体育赛事在线观看，实时比分、赛程预告与赛事解说。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星火体育直播",
+  "url": "https://www.xinghuosports.example/",
+  "description": "星火体育直播是专注足球、篮球、网球等体育赛事的高清在线直播平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星火体育直播",
+    "logo": "https://www.xinghuosports.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1c6ef2;
+  --brand-dark:#1247a8;
+  --brand-soft:#e8f0ff;
+  --accent:#ff6b35;
+  --ink:#16202c;
+  --ink-2:#4a5a6b;
+  --line:#dbe3ec;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1.1rem;padding:.35rem .7rem;border-radius:10px;cursor:pointer;
+}
+.site-nav ul{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0e2c5c 0%,#1c6ef2 55%,#0e4a8a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.22;
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:1180px;margin:0 auto;
+  padding:clamp(2.2rem,6vw,4.5rem) 1.1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.2rem .8rem;border-radius:999px;font-size:.85rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.05rem;color:rgba(255,255,255,.92);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,107,53,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,107,53,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(4px);
+}
+.hero-panel h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.hero-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hero-panel li{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;color:rgba(255,255,255,.92);border-bottom:1px dashed rgba(255,255,255,.22);padding-bottom:.5rem}
+.hero-panel li:last-child{border-bottom:0;padding-bottom:0}
+.hero-panel .score{font-weight:800;color:#ffd7c4}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(22,32,44,.13);border-color:#c3d6f7}
+.card h3{margin-bottom:.4rem;color:var(--brand-dark)}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+
+/* filter + match list */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;min-width:190px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(28,110,242,.15)}
+
+.match-list{display:grid;gap:.85rem}
+.match{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem 1.15rem;box-shadow:var(--shadow);
+  transition:transform .18s,border-color .18s;
+}
+.match:hover{transform:translateX(4px);border-color:#c3d6f7}
+.match .tag{
+  font-size:.78rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;
+  background:var(--brand-soft);color:var(--brand-dark);white-space:nowrap;
+}
+.match .teams{font-weight:700}
+.match .meta{font-size:.85rem;color:var(--ink-2);font-weight:400}
+.match .time{font-size:.85rem;color:var(--ink-2);white-space:nowrap}
+.match .time b{display:block;color:var(--accent);font-size:1rem}
+.empty-tip{display:none;color:var(--ink-2);padding:1rem 0}
+
+/* event cards */
+.event-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.event-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.event-card .body{padding:1.05rem 1.15rem 1.15rem}
+.event-card .body h3{margin-bottom:.35rem}
+.event-card .body p{font-size:.92rem;color:var(--ink-2)}
+.event-foot{display:flex;align-items:center;gap:.6rem;margin-top:.8rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .8rem;font-size:.85rem;cursor:pointer;
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#ffeae1;border-color:var(--accent);color:#d94e1c;font-weight:700}
+.mini-btn.saved{background:#e8f0ff;border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem .8rem;box-shadow:var(--shadow);
+}
+.stat .num{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;color:var(--brand);display:block}
+.stat .label{font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* subscribe & toast */
+.subscribe{
+  background:linear-gradient(120deg,#1247a8,#1c6ef2);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-bottom:.3rem}
+.subscribe p{color:rgba(255,255,255,.9);margin:0;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:180px;padding:.65rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.copy-link{
+  margin-top:1rem;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.5);
+  color:#fff;border-radius:999px;padding:.45rem 1rem;font-size:.88rem;cursor:pointer;
+}
+.copy-link:hover{background:rgba(255,255,255,.28)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer{background:#0d1b2e;color:#c6d3e2;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  text-align:center;color:#8fa3bb;font-size:.83rem;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(22,32,44,.1);
+  }
+  .site-nav.open{max-height:320px}
+  .site-nav ul{flex-direction:column;padding:.6rem 1.1rem;gap:.15rem}
+  .site-nav a{padding:.65rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .match{grid-template-columns:1fr;gap:.5rem}
+  .match .time{text-align:left}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr;gap:.6rem}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="星火体育直播首页">
+      <span class="logo-mark" aria-hidden="true">星</span>
+      <span>星火体育直播</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">核心优势</a></li>
+        <li><a href="#schedule">赛程直播</a></li>
+        <li><a href="#events">热门赛事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅提醒</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <div>
+      <span class="kicker">高清 · 低延迟 · 全终端</span>
+      <h1 id="hero-title">星火体育直播，让每一场精彩即刻抵达</h1>
+      <p class="lead">星火体育直播专注足球、篮球、网球与综合体育赛事的高清在线直播，提供实时比分、赛程预告、专业解说与多终端同步播放，帮助球迷在任何时间、任何地点跟上比赛节奏。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#schedule">查看今日直播</a>
+        <a class="btn btn-ghost" href="#features">了解播放体验</a>
+      </div>
+    </div>
+    <div class="hero-panel" aria-label="今日重点赛程">
+      <h3>今日重点赛程速览</h3>
+      <ul>
+        <li><span>足球 · 欧洲联赛第 18 轮</span><span class="score">2 : 1</span></li>
+        <li><span>篮球 · 职业联赛常规赛</span><span class="score">108 : 102</span></li>
+        <li><span>网球 · 硬地公开赛半决赛</span><span class="score">6 : 4</span></li>
+        <li><span>排球 · 女子联赛焦点战</span><span class="score">3 : 2</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">CORE EXPERIENCE</div>
+      <h2 id="features-title">为什么球迷选择星火体育直播</h2>
+      <p>平台从画质、延迟、稳定性与解说内容四个维度打磨观赛体验，让在线看球不再是折中选择，而是更轻松、更自由的日常。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">1080</div>
+        <h3>高清流畅画质</h3>
+        <p>支持多码率自适应切换，网络波动时自动降低码率保持连贯播放，弱网环境也能稳定观看高清体育赛事直播。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">⏱</div>
+        <h3>低延迟实时同步</h3>
+        <p>赛事信号接入与实时比分同步更新，关键回合与进球提示几乎与现场同步，避免层层转播带来的时间差。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">📱</div>
+        <h3>多终端随心切换</h3>
+        <p>支持手机、平板、电脑与电视端观看，账号进度云端同步，通勤路上用手机、回家用大屏无缝衔接。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🎙</div>
+        <h3>专业解说团队</h3>
+        <p>邀请资深解说与退役球员参与赛事点评，兼顾战术分析与轻松氛围，新手也能看懂比赛脉络。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">📅</div>
+        <h3>赛程智能提醒</h3>
+        <p>按球队、项目与联赛自定义订阅，开赛前推送提醒，不错过任何一场关注的焦点比赛。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🛡</div>
+        <h3>安全稳定的播放环境</h3>
+        <p>全站采用加密传输与内容防护机制，减少弹窗干扰，让观赛过程更干净、更专注。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="schedule" class="alt" aria-labelledby="schedule-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">LIVE SCHEDULE</div>
+      <h2 id="schedule-title">星火体育直播今日赛程与回放</h2>
+      <p>以下为平台当日重点安排，可按项目筛选或直接搜索球队名称，快速定位想看的那一场比赛。</p>
+    </div>
+
+    <div class="toolbar">
+      <button class="chip active" data-filter="all">全部赛事</button>
+      <button class="chip" data-filter="football">足球</button>
+      <button class="chip" data-filter="basketball">篮球</button>
+      <button class="chip" data-filter="tennis">网球</button>
+      <div class="search-box">
+        <input type="search" id="matchSearch" placeholder="搜索球队或联赛…" aria-label="搜索球队或联赛">
+      </div>
+    </div>
+
+    <div class="match-list" id="matchList">
+      <article class="match" data-cat="football" data-key="欧洲联赛 蓝鲸队 赤焰队">
+        <span class="tag">足球</span>
+        <div>
+          <div class="teams">蓝鲸队 vs 赤焰队</div>
+          <div class="meta">欧洲联赛第 18 轮 · 星光体育场 · 中文解说</div>
+        </div>
+        <div class="time"><b>19:30</b>直播中</div>
+      </article>
+      <article class="match" data-cat="basketball" data-key="职业联赛 北港队 云岭队">
+        <span class="tag">篮球</span>
+        <div>
+          <div class="teams">北港队 vs 云岭队</div>
+          <div class="meta">职业联赛常规赛 · 室内篮球馆 · 战术复盘</div>
+        </div>
+        <div class="time"><b>20:00</b>今晚开赛</div>
+      </article>
+      <article class="match" data-cat="tennis" data-key="硬地公开赛 林澈 郑修">
+        <span class="tag">网球</span>
+        <div>
+          <div class="teams">林澈 vs 郑修</div>
+          <div class="meta">硬地公开赛半决赛 · 中央球场 · 全程回放</div>
+        </div>
+        <div class="time"><b>21:15</b>预约中</div>
+      </article>
+      <article class="match" data-cat="football" data-key="城市联赛 青禾队 石城队">
+        <span class="tag">足球</span>
+        <div>
+          <div class="teams">青禾队 vs 石城队</div>
+          <div class="meta">城市联赛焦点战 · 城东体育中心 · 多机位</div>
+        </div>
+        <div class="time"><b>22:00</b>今晚开赛</div>
+      </article>
+      <article class="match" data-cat="basketball" data-key="杯赛 东岸队 澜川队">
+        <span class="tag">篮球</span>
+        <div>
+          <div class="teams">东岸队 vs 澜川队</div>
+          <div class="meta">杯赛八强 · 主场地 · 赛后集锦</div>
+        </div>
+        <div class="time"><b>次日 01:00</b>已预约 2.4 万</div>
+      </article>
+      <article class="match" data-cat="tennis" data-key="双打邀请赛 夏川组合 岳岚组合">
+        <span class="tag">网球</span>
+        <div>
+          <div class="teams">夏川组合 vs 岳岚组合</div>
+          <div class="meta">双打邀请赛决赛 · 二号球场 · 英文解说</div>
+        </div>
+        <div class="time"><b>次日 15:30</b>回放可看</div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的赛事，试试更换关键词，或切换回“全部赛事”。</p>
+  </div>
+</section>
+
+<section id="events" aria-labelledby="events-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">HIGHLIGHTS</div>
+      <h2 id="events-title">近期热门赛事与看点解析</h2>
+      <p>围绕赛季关键节点的深度内容，帮助球迷在开赛前了解球队状态、球员表现与战术变化，观看星火体育直播时更有代入感。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card event-card">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=60" alt="足球比赛中球员在绿茵场上拼抢的画面，对应星火体育直播足球赛事" loading="lazy">
+        <div class="body">
+          <h3>赛季中段争冠格局：三强分差仅四分</h3>
+          <p>随着联赛进入到中段，积分榜前三名之间仅相差四分。蓝鲸队近期连胜三场，防线稳定性明显提升；赤焰队则依靠高位逼抢屡次制造机会。本周两队的直接对话，将成为星火体育直播最受关注的焦点之战。</p>
+          <div class="event-foot">
+            <button class="mini-btn like-btn" data-count="128">👍 点赞 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card event-card">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=60" alt="篮球运动员在室内球馆上篮的瞬间，展示星火体育直播篮球赛事画面" loading="lazy">
+        <div class="body">
+          <h3>北港队新星崛起，场均贡献创生涯新高</h3>
+          <p>北港队年轻后卫最近五场场均得分超过二十五分，三分命中率稳定在四成以上。教练组围绕他调整了挡拆战术，球队整体节奏随之加快。今晚对阵云岭队，他将面对联盟防守效率最高的后场组合。</p>
+          <div class="event-foot">
+            <button class="mini-btn like-btn" data-count="96">👍 点赞 <span class="like-num">96</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card event-card">
+        <img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=900&q=60" alt="网球选手在硬地球场挥拍发球的特写，对应星火体育直播网球赛事" loading="lazy">
+        <div class="body">
+          <h3>硬地公开赛半决赛：底线拉锯或成胜负手</h3>
+          <p>林澈与郑修此前五次交手四胜一负，但最近一次交手郑修凭借更稳定的二发赢下比赛。硬地场地球速偏快，谁能率先取得发球局的主动权，谁就更可能掌握比赛节奏。星火体育直播将提供多机位与慢动作回放。</p>
+          <div class="event-foot">
+            <button class="mini-btn like-btn" data-count="74">👍 点赞 <span class="like-num">74</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card event-card">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=60" alt="综合体育赛场上运动员冲刺奔跑的场景，体现星火体育直播综合体育内容" loading="lazy">
+        <div class="body">
+          <h3>综合体育周：田径、游泳与排球轮番登场</h3>
+          <p>本周综合体育内容密集排期，田径短跑项目迎来年度收官，游泳系列赛进入决赛阶段，女子排球联赛也上演焦点对决。平台将为主力项目配置专属解说，并提供赛后技术统计与集锦回顾。</p>
+          <div class="event-foot">
+            <button class="mini-btn like-btn" data-count="58">👍 点赞 <span class="like-num">58</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="stats-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">BY THE NUMBERS</div>
+      <h2 id="stats-title">星火体育直播的观赛数据</h2>
+      <p>持续增长的赛事覆盖与稳定播放体验，是球迷长期选择星火体育直播的原因。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="num">3200+</span><span class="label">年度直播场次</span></div>
+      <div class="stat"><span class="num">18</span><span class="label">覆盖体育项目</span></div>
+      <div class="stat"><span class="num">99.2%</span><span class="label">播放成功率</span></div>
+      <div class="stat"><span class="num">260万</span><span class="label">月活跃观赛用户</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">FAQ</div>
+      <h2 id="faq-title">星火体育直播常见问题</h2>
+      <p>关于观看方式、画质选择与提醒设置的常见疑问，这里集中解答。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看星火体育直播需要下载客户端吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>无需强制下载。通过手机或电脑浏览器即可直接观看网页端直播；如需更稳定的后台播放与大屏投屏体验，也可以选择官方应用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">直播出现卡顿应该如何调整画质？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>播放器默认开启自适应码率。若网络不稳定，可在播放控制栏手动切换到标清或流畅模式，待网络恢复后再切回高清。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何为关注的球队设置开赛提醒？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在赛程列表中点击对应赛事卡片，选择“订阅提醒”即可。开赛前平台会通过站内通知推送提示，支持按球队、联赛与项目分别设置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">错过直播还能回看吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>大部分焦点赛事在直播结束后会提供完整回放与精彩集锦，回放入口与直播页面保持一致，方便快速找到。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">同一账号可以同时在几个设备上观看？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>常规情况下支持两台设备同时在线。若遇到异地登录提示，可在账号安全中心查看并下线异常设备。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe">
+  <div class="wrap">
+    <div class="subscribe">
+      <div>
+        <h2>订阅星火体育直播赛事提醒</h2>
+        <p>输入邮箱即可接收每日重点赛程与开赛提醒，内容简洁，可随时退订。</p>
+      </div>
+      <form class="sub-form" id="subForm">
+        <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+        <button class="btn btn-primary" type="submit">立即订阅</button>
+      </form>
+      <div>
+        <button class="copy-link" id="copyLink">🔗 复制星火体育直播页面链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>星火体育直播</h4>
+        <p>专注体育赛事在线直播与赛事内容服务，覆盖足球、篮球、网球及综合体育项目，为球迷提供清晰、稳定、及时的观赛体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">核心优势</a></li>
+          <li><a href="#schedule">赛程直播</a></li>
+          <li><a href="#events">热门赛事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#schedule">足球直播</a></li>
+          <li><a href="#schedule">篮球直播</a></li>
+          <li><a href="#schedule">网球直播</a></li>
+          <li><a href="#events">赛事看点解析</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 星火体育直播 · 高清体育赛事在线观看平台 · 内容仅供赛事资讯参考
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      siteNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // filter + search
+  var chips=document.querySelectorAll('.chip');
+  var matches=document.querySelectorAll('.match');
+  var searchInput=document.getElementById('matchSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    matches.forEach(function(m){
+      var catOk=(currentFilter==='all'||m.dataset.cat===currentFilter);
+      var keyOk=(kw===''||(m.dataset.key||'').toLowerCase().indexOf(kw)>-1);
+      var show=catOk&&keyOk;
+      m.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // like / save
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var num=btn.querySelector('.like-num');
+      var base=parseInt(btn.dataset.count,10);
+      var cur=parseInt(num.textContent,10);
+      num.textContent=liked?cur+1:Math.max(base,cur-1);
+      if(!liked&&num.textContent==='')num.textContent=base;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // subscribe
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!email||email.indexOf('@')<1){showToast('请输入有效的邮箱地址');return;}
+    showToast('订阅成功，赛程提醒将发送至 '+email);
+    subForm.reset();
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制')});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('页面链接已复制')}catch(err){showToast('复制失败，请手动复制地址栏')}
+      document.body.removeChild(t);
+    }
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
